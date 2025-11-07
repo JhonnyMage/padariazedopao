@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Padaria Zé do Pão - As melhores massas feitas pelas mãos do Zé do Pão">
+  <meta name="keywords" content="padaria, pães, sanduíches, salgados, doces, bolos, café, São Paulo, Lourenço de Almeida, Vila Azevedo">
+  <meta name="author" content="José da Silva">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Padaria Zé do Pão</title>
+  <link href='/css/cart.css' rel='stylesheet'>
+  <link rel="stylesheet" href="/css/reset.css">
+</head>
+<body>
+  <!-- Cabeçalho do Site da Padaria 
+   Imagem do Nome da Padaria-->
+
+  <!-- Menu de Navegação da Padaria
+   Menu para voltar a página principal
+   Cadastro do cliente
+   feedback do cliente
+   Contatos -->
+  
+   <header class="cabeçalho_padaria">
+    <img src="../Image/Assets/Nome da Padaria Zé do Pão.png" alt="Nome da Padaria" class="nome_padaria">
+    <div class="navegacao_icon" id="nav_icon">&#9776;</div>
+    <nav class="cabeçalho_navegacao" id="nav_links">
+      <a href="../index.html" class="navegacao_link">Menu</a>
+      <a href="form.html" class="navegacao_link">Cadastro</a>
+      <a href="feedback.html" class="navegacao_link">Feedback</a>
+      <a href="contact.html" class="navegacao_link">Contato</a>
+    </nav>
+  </header>
+
+  <main class="formulario">
+    <!-- Formulário do Carrinho de Compras da Padaria Zé do Pão-->
+    <h1 class="carrinho_compras">🛒 Carrinho de Compras</h1>
+
+    <form action="cart.html" method="post">
+      <fieldset>
+        <div id="lista_carrinho"></div>
+        <button id="limpar_carrinho" class="botao" type="reset">Limpar o carrinho</button>
+      </fieldset>
+
+      <label for="preco_final">Preço total (sem taxas): R$</label>
+      <input type="number" name="preco_final" id="preco_final" readonly><br>
+
+      <label for="taxas">Taxas e impostos: R$</label>
+      <input type="number" id="taxas" readonly><br>
+
+      <label for="frete">Taxa de entrega (frete): R$</label>
+      <input type="number" id="frete" readonly><br>
+
+      <label for="total_geral">Total final (com taxas): R$</label>
+      <input type="number" id="total_geral" readonly><br>
+
+      <hr>
+
+      <label for="pagamento">Tipo de pagamento:</label>
+      <select name="pagamento" id="pagamento" required>
+        <option value="">Selecione um tipo de pagamento</option>
+        <option value="cartao_credito">Cartão de crédito</option>
+        <option value="cartao_debito">Cartão de débito</option>
+        <option value="dinheiro">Dinheiro</option>
+        <option value="pix">PIX</option>
+        <option value="boleto">Boleto</option>
+      </select><br>
+
+      <hr>
+
+      <label for="desconto">Pontos de fidelidade (R$):</label>
+      <select name="desconto" id="desconto">
+        <option value="">0 pontos</option>
+        <option value="cupom_desconto">1 ponto</option>
+        <option value="promocao_segunda">2 pontos</option>
+        <option value="promocao_terca">3 pontos</option>
+        <option value="promocao_quarta">4 pontos</option>
+        <option value="promocao_quinta">5 pontos</option>
+        <option value="promocao_sexta">6 pontos</option>
+        <option value="promocao_evento">7 pontos</option>
+      </select>
+      <button class="botao">Enviar Pontos</button><br>
+
+      <hr>
+
+      <label for="valor_pago">Valor pago (R$):</label>
+      <input type="number" id="valor_pago"><br>
+    
+      <label for="troco">Troco (R$):</label>
+      <input type="number" id="troco" readonly><br>
+    
+      <hr>
+
+      <label for="moeda">Converter total para:</label>
+      <select id="moeda">
+        <option value="BRL">Real (BRL)</option>
+        <option value="USD">Dólar (USD)</option>
+        <option value="EUR">Euro (EUR)</option>
+        <option value="JPY">Iene (JPY)</option>
+      </select>
+      <button type="button" id="converter_moeda" class="botao">Converter</button><br>
+    
+      <label for="valor_convertido">Total convertido:</label>
+      <input type="text" id="valor_convertido" readonly><br>
+    
+      <hr>
+
+      <label for="data_pedido">Data do pedido:</label>
+      <input type="text" id="data_pedido" readonly><br>
+
+      <label for="hora_pedido">Hora do pedido:</label>
+      <input type="text" id="hora_pedido" readonly><br>
+
+      <hr>
+      <input type="submit" value="Finalizar compra">
+    </form>
+  </main>
+
+  <!-- Rodapé da Padaria
+   Localização da Padaria
+   Termos de uso e Política de Privacidade da Padaria 
+   Contatos da Padaria/junto com os links de redes sociais da padaria-->
+   <footer class="rodape_padaria">
+    <section class="localizacao_contato">
+      <h2 class="lugar">Padaria Zé do Pão</h2>
+      <h2 class="localizacao">Rua Lourenço de Almeida, 29 - Vila Azevedo, São Paulo - SP</h2>
+      <h2 class="termos_privacidade">Termos de uso e Política de Privacidade</h2>
+      <h2 class="contato">Telefone: +55 (11) 1234-567</h2>
+    </section>
+    <!-- Links das redes sociais da Padaria Zé do Pão -->
+    <section class="redes_sociais">
+      <button class="link_rede"> <img src="../Image/Assets/instagram logo_icon.png" alt="app Insta" width="55" height="55"></button>
+      <button class="link_rede"> <img src="../Image/Assets/facebook logo_icon.png" alt="app Face" width="49" height="49"></button>
+      <button class="link_rede"><img src="../Image/Assets/whatsapp logo_icon.png" alt="app Sapp" width="48" height="48"></button>
+    </section>
+  </footer>
+  <script defer type="text/javascript" src="../JavaScript/main.js"></script>
+</body>
+</html>

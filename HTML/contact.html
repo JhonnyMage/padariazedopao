@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Padaria Zé do Pão - As melhores massas feitas pelas mãos do Zé do Pão">
+  <meta name="keywords" content="padaria, pães, sanduíches, salgados, doces, bolos, café, São Paulo, Lourenço de Almeida, Vila Azevedo">
+  <meta name="author" content="José da Silva">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Padaria Zé do Pão</title>
+  <link href='/css/contact.css' rel='stylesheet'>
+  <link rel="stylesheet" href="/css/reset.css">
+</head>
+<body>
+  <!-- Cabeçalho do Site da Padaria 
+   Imagem do Nome da Padaria-->
+
+  <!-- Menu de Navegação da Padaria
+   Carrinho de compras com os produtos
+   Cadastro do cliente
+   feedback do cliente
+   Menu para voltar a página principal -->
+  
+  <header class="cabeçalho_padaria">
+    <img src="../Image/Assets/Nome da Padaria Zé do Pão.png" alt="Nome da Padaria" class="nome_padaria">
+    <div class="navegacao_icon" id="nav_icon">&#9776;</div>
+    <nav class="cabeçalho_navegacao" id="nav_links">
+      <a href="../index.html" class="navegacao_link">Menu</a>
+      <a href="cart.html" class="navegacao_link">Carrinho</a>
+      <a href="form.html" class="navegacao_link">Cadastro</a>
+      <a href="feedback.html" class="navegacao_link">Feedback</a>
+    </nav>
+  </header>
+
+  <main class="formulario">
+    <!-- Formulário do Contato da Padaria Zé do Pão -->
+    <h1 class="pagina_cadastro">Contato da Padaria</h1>
+
+    <form action="contact.html" method="post">
+      <label for="nome">Nome:</label><br>
+      <input type="text" id="nome" name="nome" pattern="[A-Za-z]{3}" title="João Paulo de Oliveira Silva" placeholder="Nome Completo" required><br>
+
+      <label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="ex: john.archibald.campbell@example-pet-store.com" required><br>
+
+      <label for="telefone">Telefone:</label><br>
+      <input type="tel" id="telefone" name="telefone" placeholder="ex: (11) 99999-9999" required><br>
+
+      <label for="assunto">Assunto:</label><br>
+      <select name="assunto"" id="assunto" required>
+        <option value="">Selecione um assunto</option>
+        <option value="Cardapio"> Cardápio</option>
+        <option value="Navegacao"> Navegação</option>
+        <option value="Apresentacao"> Apresentação</option>
+        <option value="Eficiencia"> Eficiência</option>
+        <option value="Seguranca"> Segurança</option>
+        <option value="Comunicacao"> Comunicação</option>
+        <option value="Videos"> Vídeos</option>
+        <option value="Marketing"> Marketing</option>
+      </select><br>
+
+      <label for="mensagem">Mensagem:</label><br>
+      <textarea id="mensagem" name="mensagem" rows="10" cols="50" minlength="10" placeholder="Escreva uma mensagem aqui" required></textarea><br>
+
+      <button class="botao" type="submit">Enviar a mensagem</button>
+      <button class="botao" type="reset">Limpar</button>
+    </form>
+  </main>
+
+  <!-- Rodapé da Padaria
+   Localização da Padaria
+   Termos de uso e Política de Privacidade da Padaria 
+   Contatos da Padaria/junto com os links de redes sociais da padaria-->
+   <footer class="rodape_padaria">
+    <section class="localizacao_contato">
+      <h2 class="lugar">Padaria Zé do Pão</h2>
+      <h2 class="localizacao">Rua Lourenço de Almeida, 29 - Vila Azevedo, São Paulo - SP</h2>
+      <h2 class="termos_privacidade">Termos de uso e Política de Privacidade</h2>
+      <h2 class="contato">Telefone: +55 (11) 1234-567</h2>
+    </section>
+    <!-- Links das redes sociais da Padaria Zé do Pão -->
+    <section class="redes_sociais">
+      <button class="link_rede"> <img src="../Image/Assets/instagram logo_icon.png" alt="app Insta" width="55" height="55"></button>
+      <button class="link_rede"> <img src="../Image/Assets/facebook logo_icon.png" alt="app Face" width="49" height="49"></button>
+      <button class="link_rede"><img src="../Image/Assets/whatsapp logo_icon.png" alt="app Sapp" width="48" height="48"></button>
+    </section>
+  </footer>
+  <script defer type="text/javascript" src="../JavaScript/main.js"></script>
+</body>
+</html>

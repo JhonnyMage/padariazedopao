@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Padaria Zé do Pão - As melhores massas feitas pelas mãos do Zé do Pão">
+  <meta name="keywords" content="padaria, pães, sanduíches, salgados, doces, bolos, café, São Paulo, Lourenço de Almeida, Vila Azevedo">
+  <meta name="author" content="José da Silva">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Padaria Zé do Pão</title>
+  <link href='/css/style.css' rel='stylesheet'>
+  <link rel="stylesheet" href="/css/reset.css">
+</head>
+<body>
+    <!-- Cabeçalho do Site da Padaria 
+    Imagem do Nome da Padaria-->
+
+    <!-- Menu de Navegação da Padaria
+    Carrinho de compras com os produtos
+    Cadastro do cliente
+    feedback do cliente
+    Contatos -->
+  <div class="layout">
+    <header class="cabeçalho_padaria">
+      <img src="Image/Assets/Nome da Padaria Zé do Pão.png" alt="Nome da Padaria" class="nome_padaria">
+      <div class="navegacao_icon" id="nav_icon">&#9776;</div>
+      <nav class="cabeçalho_navegacao" id="nav_links">
+        <a href="./HTML/cart.html" class="navegacao_link">Carrinho<span class="navegacao_tooltip">Seu pedido e pagamento</span></a>
+        <a href="./HTML/form.html" class="navegacao_link">Cadastro<span class="navegacao_tooltip">Seja um cliente</span></a>
+        <a href="./HTML/feedback.html" class="navegacao_link">Feedback<span class="navegacao_tooltip">Avalie nossa Padaria</span></a>
+        <a href="./HTML/contact.html" class="navegacao_link">Contato<span class="navegacao_tooltip">Entre em contato</span></a>
+      </nav>
+      <div class="container_notific">
+        <img src="Image/Assets/notification_icon.png" alt="Notificação" width="100" height="50" class="notificacao" onclick="">
+        <span class="notific_tooltip">Notificações</span>
+      </div>
+      <div class="container_menu">
+        <img src="Image/Assets/Menu_Icon.png" alt="Menu da Padaria" width="100" height="50" class="navegacao_menu" onclick="toggleModal()">
+        <span class="menu_tooltip">Navegação da Padaria</span>
+      </div>
+      <div id="modal_navegacao" class="modal">
+        <div class="modal_content">
+          <input type="search" id="procurar_menu" placeholder="🔍 Buscar Produtos">
+        </div>
+      </div>
+    </header>
+    <!-- Conteúdo da Padaria -->
+    <main class="conteudo_padaria">
+
+      <!-- Logo da Padaria (bem-vindo e frase)
+      Sobre a Padaria (história e diferenciais)
+      Produtos da Padaria
+      Horários de Funcionamento -->
+  
+      <!-- Logo da Padaria Zé do Pão -->
+      <section id="logo" class="conteudo_logo">
+        <img src="Image/Assets/Logo_Padaria Zé do Pão.png" alt="Lodo da Padaria Zé do Pão" width="300" height="300" class="logo_padaria">
+        <h1 class="bem_vindo">Bem Vindo a Padaria <br><strong>Zé do Pão</strong></h1>
+        <h2 class="frase_padaria">As melhores massas feitas pelas mãos do Zé do Pão</h2>
+      </section>
+
+      <!-- Parágrafo falando sobre a história, o propósito e os diferencias da padaria -->
+      <section class="conteudo_sobre">
+        <h2 class="sobre_padaria">Nossa Padaria</h2>
+        <p class="historia_padaria">
+          Através de sua cozinha, José da Silva sempre deixava sua família feliz com seus pães e sanduíches que fazia com suas próprias mãos. <br>
+          Com isso, ele deu origem a nossa padaria para compartilhar essa felicidade a outras pessoas. <br>
+          Temos salgados saborosos, doces delicioso, bolos e pães temáticos para diferentes momentos.
+        </p>
+
+        <!-- Lista dos diferenciais da Padaria Zé do Pão -->
+        <h2 class="diferenciais_padaria">Nossas Especialidades:</h2>
+        <ol class="lista_especialidades">
+        <li>Pães temáticos</li>
+        <li>Ingredientes tradicionais</li>
+        <li>Promoções semanais em cada produto</li>
+        </ol>
+
+        <video src="Videos/Vídeo_Padaria Zé do Pão.mp4" loop="true" controls="true" class="video_padaria"></video>
+      </section>
+
+      <!-- Lista dos produtos da Padaria Zé do Pão -->
+      <section class="produtos_padaria">
+        <h2 class="subtitulo_produtos">Nossos Produtos:</h2>
+        <ul class="lista_produtos">
+        <li><a href="#produto_paes" class="caption">Pães</a></li>
+        <li><a href="#produto_frios" class="caption">Frios</a></li>
+        <li><a href="#produto_sanduiches" class="caption">Sanduíches</a></li>
+        <li><a href="#produto_salgados" class="caption">Salgados</a></li>
+        <li><a href="#produto_doces" class="caption">Doces</a></li>
+        <li><a href="#produto_bolos" class="caption">Bolos</a></li>
+        <li><a href="#produto_bebidas" class="caption">Bebidas</a></li>
+        </ul>
+
+        <table class="tabela_produtos">
+      <caption class="titulo_produtos"> Produtos e preços da Padaria </caption>
+        <tr class="coluna_cabecalho_produtos">
+          <th>Categorias</th>
+          <th>Produtos</th>
+          <th>Preços</th>
+        </tr>
+
+        <tr class="coluna_produtos">
+          <td>Pães</td>
+          <td>Tradicionais, Temáticos</td>
+          <td>R$ 1,50 - R$ 2,00/R$ 10,00 - R$ 12,00</td>
+        </tr>
+
+        <tr class="coluna_produtos">
+          <td>Frios</td>
+          <td>Queijos, Carnes</td>
+          <td>R$ 4,50 - R$ 7,50</td>
+        </tr>
+
+        <tr class="coluna_produtos">
+          <td>Sanduíches</td>
+          <td>Carne ou Frango, Salada</td>
+          <td>R$ 4,00 - R$ 10,00</td>
+        </tr>
+
+        <tr class="coluna_produtos">
+          <td>Salgados</td>
+          <td>Carne, Frango, Calabresa</td>
+          <td>R$ 8,00 - R$ 12,00</td>
+        </tr>
+
+        <tr class="coluna_produtos">
+          <td>Doces</td>
+          <td>Brigadeiros, Rosquinhas</td>
+          <td>R$ 3,00 - R$ 15,00</td>
+        </tr>
+
+        <tr class="coluna_produtos">
+          <td>Bolos</td>
+          <td>Caseiros, Cupcakes</td>
+          <td>R$ 15,00 - R$ 20,50/R$ 10,00 - R$ 12,50</td>
+        </tr>
+
+        <tr class="coluna_produtos">
+          <td>Bebidas</td>
+          <td>Suco e Água, Refrigerante, Café ou Chá</td>
+          <td>R$ 2,00 - R$ 5,00</td>
+        </tr>
+        </table>
+      </section>
+
+      <section class="horarios_padaria">
+        <h2 class="subtitulo_horarios">Nossos horários e promoções:</h2>
+
+        <table class="tabela_horarios">
+        <tr class="coluna_horarios">
+          <th>Segunda-feira</th>
+          <td>07:00 ás 11:00 e 14:00 ás 18:00</td>
+          <td>10% de desconto nos pães temáticos e frios</td>
+        </tr>
+        
+        <tr class="coluna_horarios">
+          <th>Terça-feira</th>
+          <td>07:00 ás 11:00 e 14:00 ás 18:00</td>
+          <td>10% de desconto nos sanduíches</td>
+        </tr>
+
+        <tr class="coluna_horarios">
+          <th>Quarta-feira</th>
+          <td>07:00 ás 11:00 e 14:00 ás 18:00</td>
+          <td>20% de desconto nos salgados e rosquinhas</td>
+        </tr>
+
+        <tr class="coluna_horarios">
+          <th>Quinta-feira</th>
+          <td>07:00 ás 11:00 e 14:00 ás 18:00</td>
+          <td>20% de desconto nos bolos caseiros</td>
+        </tr>
+
+        <tr class="coluna_horarios">
+          <th>Sexta-feira</th>
+          <td>07:00 ás 11:00 e 14:00 ás 18:00</td>
+          <td>10% de desconto nos pães temáticos</td>
+        </tr>
+
+        <tr class="coluna_horarios">
+          <th>Sábado</td>
+          <td>7:30 ás 11:00 e 14:30 ás 18:00</td>
+          <td>10% de desconto nos salgados e cupcakes/td>
+        </tr>
+
+        <tr class="coluna_horarios">
+          <th>Domingo</th>
+          <td>8:00 ás 12:00</td>
+          <td>Desconto só em eventos</td>
+        </tr>
+        </table>
+      </section>
+
+      <!-- Produtos da Padaria
+      Cada categoria de produto da padaria e suas subcategorias
+      Cada subcategoria com as fotos de seus produtos -->
+
+      <section class="conteudo_principal">
+        <!-- Pães da Padaria -->
+        <h2 id="produto_paes" class="produtos_categorias">Pães</h2>
+        <h3 class="categoria">Pães tradicionais</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+        
+          <div class="categoria_itens_container">
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures breads/Pão frânces.png" alt="Pão frânces" data-preco="1.50" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Pão francês</span>
+              <div id="nome_produto" class="legenda">Pão frânces</div>
+              <div id="preco_produto" class="legenda">R$ 1.50</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures breads/Pão de queijo.png" alt="Pão de queijo" data-preco="1.50" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Pão de queijo</span>
+              <div class="legenda">Pão de queijo</div>
+              <div id="preco_produto" class="legenda">R$ 1.50</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+        
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures breads/Pão Baguete.png" alt="Pão Baguete" data-preco="2.00" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Baguetes</span>
+              <div class="legenda">Baguetes</div>
+              <div id="preco_produto" class="legenda">R$ 2.00</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+        
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures breads/Pão Doce.png" alt="Pão Doce" data-preco="2.00" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Pão doce</span>
+              <div class="legenda">Pão doce</div>
+              <div id="preco_produto" class="legenda">R$ 2.00</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+          </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>        
+
+        <h3 class="categoria">Pães temáticos</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures breads/Pães temáticos de mar.png" alt="Pão temático de mar" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Pães tema. mar</span>
+            <div class="legenda">Pães temáticos de mar</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures breads/Pães temáticos de natureza.png" alt="Pão temático de natureza" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Pães tema. natureza</span>
+            <div class="legenda">Pães temáticos de natureza</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures breads/Pães temáticos de espaço.png" alt="Pão temático de espaço" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Pães tema. espaço</span>
+            <div class="legenda">Pães temáticos de espaço</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <!-- Frios da Padaria -->
+        <h2 id="produto_frios" class="produtos_categorias">Frios</h2>
+        <h3 class="categoria">Queijos</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Frieges/Pictures cheeses/Queijo minas.png" alt="Frio Queijo minas" data-preco="6.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Queijo minas</span>
+            <div class="legenda">Queijo minas 100g</div>
+            <div id="preco_produto" class="legenda">R$ 6.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Frieges/Pictures cheeses/Queijo prato.png" alt="Frio Queijo prato" data-preco="4.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Queijo prato</span>
+            <div class="legenda">Queijo Prato 100g</div>
+            <div id="preco_produto" class="legenda">R$ 4.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Frieges/Pictures cheeses/Queijo parmesão.png" alt="Frio Queijo parmesão" data-preco="4.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Queijo parmesão</span>
+            <div class="legenda">Queijo Parmesão 100g</div>
+            <div id="preco_produto" class="legenda">R$ 4.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Frieges/Pictures cheeses/Requeijão.png" alt="Requeijão" data-preco="7.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Requeijão</span>
+            <div class="legenda">Requeijão</div>
+            <div id="preco_produto" class="legenda">R$ 7.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Carnes</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Frieges/Pictures meats/Mortadela.png" alt="Frio Mortadela" data-preco="5.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Mortadela</span>
+            <div class="legenda">Mortadela 100g</div>
+            <div id="preco_produto" class="legenda">R$ 5.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Frieges/Pictures meats/Peito de peru.png" alt="Frio Peito de peru" data-preco="7.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Peito de peru</span>
+            <div class="legenda">Peito de peru 100g</div>
+            <div id="preco_produto" class="legenda">R$ 7.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Frieges/Pictures meats/Presunto.png" alt="Frio Presunto" data-preco="5.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Presunto</span>
+            <div class="legenda">Presunto 100g</div>
+            <div id="preco_produto" class="legenda">R$ 5.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <!-- Sanduíches da Padaria -->
+        <h2 id="produto_sanduiches" class="produtos_categorias">Sanduíches</h2>
+        <h3 class="categoria">Sanduíches de Carne ou Frango</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures sandwich/Sanduíche de carne.png" alt="Sanduíche de carne" data-preco="8.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Sanduíche de Carne</span>
+            <div class="legenda">Sanduíche de Carne</div>
+            <div id="preco_produto" class="legenda">R$ 8.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures sandwich/Sanduíche de frango.png" alt="Sanduíche de frango" data-preco="6.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Sanduíche de Frango</span>
+            <div class="legenda">Sanduíche de Frango</div>
+            <div id="preco_produto" class="legenda">R$ 6.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures sandwich/Hamburguer de carne.png" alt="Hamburguer de carne" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Hambúrguer de Carne</span>
+            <div class="legenda">Hambúrguer de Carne</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures sandwich/Hamburguer de frango.png" alt="Hamburguer de frango" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Hambúrguer de Frango</span>
+            <div class="legenda">Hambúrguer de Frango</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Sanduíches de Salada</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures sandwich/Sanduíche de salada.png" alt="Sanduíche de salada" data-preco="4.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Sanduíche de Salada</span>
+            <div class="legenda">Sanduíche de Salada</div>
+            <div id="preco_produto" class="legenda">R$ 4.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures sandwich/Sanduíche de salada de atum.png" alt="Sanduíche de salada de atum" data-preco="5.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Sanduíche de Salada de Atum</span>
+            <div class="legenda">Sanduíche de Salada de Atum</div>
+            <div id="preco_produto" class="legenda">R$ 5.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <!-- Salgados da Padaria -->
+        <h2 id="produto_salgados" class="produtos_categorias">Salgados</h2>
+        <h3 class="categoria">Salgados de Carne</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Coxinha de carne.png" alt="Salgado Coxinha de carne" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Coxinha de carne</span>
+            <div class="legenda">Coxinha de carne</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Esfiha de carne.png" alt="Salgado Esfiha de carne" data-preco="12.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Esfiha de carne</span>
+            <div class="legenda">Esfiha de carne</div>
+            <div id="preco_produto" class="legenda">R$ 12.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Pastel de carne.png" alt="Salgado Pastel de carne" data-preco="12.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Pastel de carne</span>
+            <div class="legenda">Pastel de carne</div>
+            <div id="preco_produto" class="legenda">R$ 12.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Salgados de Frango</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Coxinha de frango.png" alt="Salgado Coxinha de frango" data-preco="8.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Coxinha de frango</span>
+            <div class="legenda">Coxinha de frango</div>
+            <div id="preco_produto" class="legenda">R$ 8.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Esfiha de frango.png" alt="Salgado Esfiha de frango" data-preco="9.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Esfiha de frango</span>
+            <div class="legenda">Esfiha de frango</div>
+            <div id="preco_produto" class="legenda">R$ 9.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Pastel de frango.png" alt="Salgado Pastel de frango" data-preco="9.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Pastel de frango</span>
+            <div class ="legenda">Pastel de frango</div>
+            <div id="preco_produto" class="legenda">R$ 9.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Salgados de Calabresa</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Coxinha de calabresa.png" alt="Salgado Coxinha de calabresa" data-preco="8.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Coxinha de calabresa</span>
+            <div class="legenda">Coxinha de calabresa</div>
+            <div id="preco_produto" class="legenda">R$ 8.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Esfiha de calabresa.png" alt="Salgado Esfiha de calabresa" data-preco="9.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Esfiha de calabresa</span>
+            <div class="legenda">Esfiha de calabresa</div>
+            <div id="preco_produto" class="legenda">R$ 9.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures snacks/Pastel de calabresa.png" alt="Salgado Pastel de calabresa" data-preco="9.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Pastel de calabresa</span>
+            <div class="legenda">Pastel de calabresa</div>
+            <div id="preco_produto" class="legenda">R$ 9.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+        
+
+        <!-- Doces da Padaria -->
+        <h2 id="produto_doces" class="produtos_categorias">Doces</h2>
+        <h3 class="categoria">Brigadeiros</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures candys/Brigadeiros/Brigadeiros de chocolate.png" alt="Brigadeiros de chocolate" data-preco="3.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Brigadeiros de chocolate</span>
+            <div class="legenda">Brigadeiros de chocolate</div>
+            <div id="preco_produto" class="legenda">R$ 3.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures candys/Brigadeiros/Brigadeiros de leite ninho.png" alt="Brigadeiros de leite ninho" data-preco="3.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Brigadeiros de leite ninho</span>
+            <div class="legenda">Brigadeiros de leite ninho</div>
+            <div id="preco_produto" class="legenda">R$ 3.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures candys/Brigadeiros/Casadinhos.png" alt="Casadinhos" data-preco="3.20" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Brigadeiros casadinhos</span>
+            <div class="legenda">Brigadeiros <br>casadinhos</div>
+            <div id="preco_produto" class="legenda">R$ 3.20</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Rosquinhas</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures candys/Donauts/Rosquinha de chocolate.png" alt="Rosquinha de chocolate" data-preco="12.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Rosquinha de chocolate</span>
+            <div class="legenda">Rosquinha de chocolate</div>
+            <div id="preco_produto" class="legenda">R$ 12.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures candys/Donauts/Rosquinha de morango.png" alt="Rosquinha de morango" data-preco="12.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Rosquinha de morango</span>
+            <div class="legenda">Rosquinha de<br> morango</div>
+            <div id="preco_produto" class="legenda">R$ 12.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures candys/Donauts/Rosquinha de trigo integral.png" alt="Rosquinha de trigo integral" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Rosquinha de trigo integral</span>
+            <div class="legenda">Rosquinha de<br> trigo integral</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <!-- Bolos da Padaria -->
+        <h2 id="produto_bolos" class="produtos_categorias">Bolos</h2>
+        <h3 class="categoria">Caseiros</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Cakes/Normal_Cakes/Bolo de chocolate.png" alt="Bolo caseiro de chocolate" data-preco="15.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Bolo de chocolate</span>
+            <div class="legenda">Bolo de chocolate</div>
+            <div id="preco_produto" class="legenda">R$ 15.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Cakes/Normal_Cakes/Bolo de fubá.png" alt="Bolo caseiro de fubá" data-preco="16.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Bolo de fubá</span>
+            <div class="legenda">Bolo de fubá</div>
+            <div id="preco_produto" class="legenda">R$ 16.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Cakes/Normal_Cakes/Bolo de fubá com limão.png" alt="Bolo caseiro de fubá com limão" data-preco="16.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Bolo de fubá com limão</span>
+            <div class="legenda">Bolo de fubá com<br> limão</div>
+            <div id="preco_produto" class="legenda">R$ 16.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Cakes/Normal_Cakes/Bolo de fubá com goiabada.png" alt="Bolo caseiro de fubá com goiabada" data-preco="17.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Bolo de fubá com goiabada</span>
+            <div class="legenda">Bolo de fubá com<br> goiabada</div>
+            <div id="preco_produto" class="legenda">R$ 17.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Cupcakes</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Cakes/Cupcakes/Cupcake de Red Velvet.png" alt="Cupcake de Red Velvet" data-preco="10.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Cupcake de Red Velvet</span>
+            <div class="legenda">Cupcake de Red Velvet com cobertura de cream cheese</div>
+            <div id="preco_produto" class="legenda">R$ 10.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Cakes/Cupcakes/Cupcake de chocolate_cobertura de baunilha azul.png" alt="Cupcake de chocolate_cobertura de baunilha" data-preco="12.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Cupcake de chocolate com baunilha</span>
+            <div class="legenda">Cupcake de chocolate com cobertura de baunilha</div>
+            <div id="preco_produto" class="legenda">R$ 12.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Cakes/Cupcakes/Cupcake de limão.png" alt="Cupcake de limão" data-preco="10.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Cupcake de limão com baunilha</span>
+            <div class="legenda">Cupcake de limão<br> com cobertura de baunilha</div>
+            <div id="preco_produto" class="legenda">R$ 10.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+        <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <!-- Bebidas da Padaria -->
+        <h2 id="produto_bebidas" class="produtos_categorias">Bebidas</h2>
+        <h3 class="categoria">Suco e Água</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Drinks/Juice_water/Suco de laranja.png" alt="Suco de laranja" data-preco="2.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Suco de laranja</span>
+            <div class="legenda">Suco de<br> laranja</div>
+            <div id="preco_produto" class="legenda">R$ 2.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Drinks/Juice_water/Suco de limão.png" alt="Suco de limão" data-preco="2.50" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Suco de limão</span>
+            <div class="legenda">Suco de<br> limão</div>
+            <div id="preco_produto" class="legenda">R$ 2.50</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Drinks/Juice_water/Suco de abacaxi.png" alt="Suco de abacaxi" data-preco="3.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Suco de abacaxi</span>
+            <div class="legenda">Suco de<br> abacaxi</div>
+            <div id="preco_produto" class="legenda">R$ 3.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Drinks/Juice_water/Água mineral sem gás 500ml.png" alt="Água mineral sem gás" data-preco="2.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Água sem gás</span>
+            <div class="legenda">Água mineral sem gás 500ml</div>
+            <div id="preco_produto" class="legenda">R$ 2.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Drinks/Juice_water/Água mineral com gás 500ml.png" alt="Água mineral com gás" data-preco="3.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Água com gás</span>
+            <div class="legenda">Água mineral com gás 500ml</div>
+            <div id="preco_produto" class="legenda">R$ 3.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Refrigerante</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+          <div class="categoria_itens_container">
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures Drinks/Refri/Coca-Cola 600ml.png" alt="Coca-Cola" data-preco="3.00" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Coca-cola</span>
+              <div class="legenda">Coca-Cola 600ml</div>
+              <div id="preco_produto" class="legenda">R$ 3.00</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures Drinks/Refri/Guaraná 600ml.png" alt="Guaraná" data-preco="3.00" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Guaraná</span>
+              <div class="legenda">Guaraná 600ml</div>
+              <div id="preco_produto" class="legenda">R$ 3.00</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures Drinks/Refri/Fanta laranja 600ml.png" alt="Fanta laranja" data-preco="3.00" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Fatna laranja</span>
+              <div class="legenda">Fanta laranja 600ml</div>
+              <div id="preco_produto" class="legenda">R$ 3.00</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+            <div class="categoria_itens">
+              <img src="Image/Pictures/Pictures Drinks/Refri/Sprite 600ml.png" alt="Sprite" data-preco="4.00" class="imagem_produto" onclick="openModal(this)">
+              <span class="produto_tooltip">Sprite</span>
+              <div class="legenda">Sprite 600ml</div>
+              <div id="preco_produto" class="legenda">R$ 4.00</div>
+              <button class="botao_comprar">Comprar</button>
+            </div>
+          </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+
+        <h3 class="categoria">Café e Chá</h3>
+        <div class="categoria_galeria">
+          <button class="esquerda" onclick="mudarSlide(-1)">&#10094;</button>
+
+        <div class="categoria_itens_container">
+          <div class="categoria_itens">
+            <img src="Image/Pictures/Pictures Drinks/Cups/Café.png" alt="Café" data-preco="2.00" class="imagem_produto" onclick="openModal(this)">
+            <span class="produto_tooltip">Café</span>
+            <div class="legenda">Café</div>
+            <div id="preco_produto" class="legenda">R$ 2.00</div>
+            <button class="botao_comprar">Comprar</button>
+          </div>
+        <div class="categoria_itens">
+          <img src="Image/Pictures/Pictures Drinks/Cups/Caputino.png" alt="Caputino" data-preco="2.00" class="imagem_produto" onclick="openModal(this)">
+          <span class="produto_tooltip">Caputino</span>
+          <div class="legenda">Caputino</div>
+          <div id="preco_produto" class="legenda">R$ 3.50</div>
+          <button class="botao_comprar">Comprar</button>
+        </div>
+        <div class="categoria_itens">
+          <img src="Image/Pictures/Pictures Drinks/Cups/Chá.png" alt="Chá" data-preco="2.00" class="imagem_produto" onclick="openModal(this)">
+          <span class="produto_tooltip">Chá</span>
+          <div id="nome_produto" class="legenda">Chá</div>
+          <div id="preco_produto" class="legenda">R$ 2.00</div>
+          <button class="botao_comprar">Comprar</button>
+        </div>
+        </div>
+
+          <button class="direita" onclick="mudarSlide(1)">&#10095;</button>
+        </div>
+      </section>
+
+      <div id="modal_compras" class="modal_comprar">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div id="container_compras" class="container_comprar">
+          <img id="modal_compras_Img" class="modal_comprar_produtos">
+          <div class="modal_text">
+            <div id="modal_nome_produto" class="modal_nome_produto"></div>
+            <div id="modal_preco_produto" class="modal_preco_produto"></div>
+          </div>
+          <button id="mais" class="botao_quant">+</button>
+          <input type="number" id="modal_quantidade" value="0" class="modal_quantidade" name="quantidade">
+          <button id="menos" class="botao_quant">-</button><br>
+          <label for="modal_total_produto" class="modal_total_produto">Preço total: R$</label>
+          <input type="number" id="modal_total_produto" class="modal_total_produto" name="total" disabled><br>
+          <button id="modal_cart" class="modal_botao">Adicionar</button>
+          <button id="modal_clear" class="modal_botao">Limpar</button>
+        </div>
+      </div>
+
+      <div id="modal_imagens" class="modal_categorias">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <img id="modal_Img" class="modal_produtos">
+      <div id="descricao" class="descricao"></div>
+      </div>
+    </main>
+
+    <!-- Rodapé da Padaria
+   Localização da Padaria
+   Termos de uso e Política de Privacidade da Padaria 
+   Contatos da Padaria/junto com os links de redes sociais da padaria-->
+   <footer class="rodape_padaria">
+    <section class="localizacao_contato">
+      <h2 class="lugar">Padaria Zé do Pão</h2>
+      <h2 class="localizacao">Rua Lourenço de Almeida, 29 - Vila Azevedo, São Paulo - SP</h2>
+      <h2 class="termos_privacidade">Termos de uso e Política de Privacidade</h2>
+      <h2 class="contato">Telefone: +55 (11) 1234-567</h2>
+    </section>
+    <!-- Links das redes sociais da Padaria Zé do Pão -->
+    <section class="redes_sociais">
+      <button class="link_rede"><img src="Image/Assets/instagram logo_icon.png" alt="app Insta" width="55" height="55"></button>
+      <button class="link_rede"><img src="Image/Assets/facebook logo_icon.png" alt="app Face" width="49" height="49"></button>
+      <button class="link_rede"><img src="Image/Assets/whatsapp logo_icon.png" alt="app Sapp" width="48" height="48"></button>
+    </section>
+  </footer>
+    <script defer type="text/javascript" src="JavaScript/main.js"></script>
+  </div>
+</body>
+</html>

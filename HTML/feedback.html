@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Padaria Zé do Pão - As melhores massas feitas pelas mãos do Zé do Pão">
+  <meta name="keywords" content="padaria, pães, sanduíches, salgados, doces, bolos, café, São Paulo, Lourenço de Almeida, Vila Azevedo">
+  <meta name="author" content="José da Silva">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Padaria Zé do Pão</title>
+  <link href='/css/feedback.css' rel='stylesheet'>
+  <link rel="stylesheet" href="/css/reset.css">
+</head>
+<body>
+  <!-- Cabeçalho do Site da Padaria 
+   Imagem do Nome da Padaria-->
+
+  <!-- Menu de Navegação da Padaria
+   Carrinho de compras com os produtos
+   Cadastro do cliente
+   Menu para voltar a página principal
+   Contatos -->
+  
+   <header class="cabeçalho_padaria">
+    <img src="../Image/Assets/Nome da Padaria Zé do Pão.png" alt="Nome da Padaria" class="nome_padaria">
+    <div class="navegacao_icon" id="nav_icon">&#9776;</div>
+    <nav class="cabeçalho_navegacao" id="nav_links">
+      <a href="../index.html" class="navegacao_link">Menu</a>
+      <a href="cart.html" class="navegacao_link">Carrinho</a>
+      <a href="form.html" class="navegacao_link">Cadastro</a>
+      <a href="contact.html" class="navegacao_link">Contato</a>
+    </nav>
+  </header>
+
+  <main class="formulario">
+    <!-- Formulário de feedback da Padaria Zé do Pão -->
+    <h1 class="pagina_feedback">FeedBack</h1>
+
+    <form action="feedback.html" method="post">
+      <fieldset>
+        <legend>Qual serviço nosso você gostaria de avaliar?</legend>
+        <input type="checkbox" id="cardapio" name="cardapio" value="Cardapio">
+        <label for="cardapio"> Cardápio e Preços</label><br>
+        <input type="checkbox" id="navegacao" name="navegacao" value="Navegacao">
+        <label for="navegacao"> Navegação do site</label><br>
+        <input type="checkbox" id="apresentacao" name="apresentacao" value="Apresentacao">
+        <label for="apresentacao"> Desing e Apresentação do site:</label><br>
+        <input type="checkbox" id="eficiencia" name="eficiencia" value="Eficiencia">
+        <label for="eficiencia"> Rapidez e Eficiência da Entrega</label><br>
+        <input type="checkbox" id="seguranca" name="seguranca" value="Seguranca">
+        <label for="seguranca"> Segurança da entrega</label><br>
+        <input type="checkbox" id="comunicacao" name="comunicacao" value="Comunicacao">
+        <label for="comunicacao"> Canais de Comunicação</label><br>
+        <input type="checkbox" id="videos" name="videos" value="Videos">
+        <label for="videos"> Vídeos e Fotos dos produtos</label><br>
+        <input type="checkbox" id="marketing" name="marketing" value="Marketing">
+        <label for="marketing"> Marketing da padaria</label><br>
+      </fieldset>
+
+      <fieldset>
+        <legend>Quanto você avalia nossos serviços?</legend>
+        <input type="radio" id="otimo" name="otimo" value="Ótimo">
+        <label for="otimo">Ótimo</label><br>
+        <input type="radio" id="bom" name="bom" value="Bom">
+        <label for="bom">Bom</label><br>
+        <input type="radio" id="regular" name="regular" value="Regular">
+        <label for="bom">Bom</label><br>
+        <input type="radio" id="regular" name="regular" value="Regular">
+        <label for="regular">Regular</label><br>
+        <input type="radio" id="ruim" name="ruim" value="Ruim">
+        <label for="ruim">Ruim</label><br>
+        <input type="radio" id="pessimo" name="pessimo" value="Péssimo">
+        <label for="pessimo">Péssimo</label><br>
+      </fieldset>
+
+      <label for="comentario">Comentário:</label><br>
+      <textarea id="comentario" name="comentario" placeholder="Escreva aqui um comentário com a sua opinião"></textarea><br>
+
+      <button class="botao" type="submit">Enviar o feedback</button>
+      <button class="botao" type="reset">Limpar</button>
+    </form>
+  </main>
+
+  <!-- Rodapé da Padaria
+   Localização da Padaria
+   Termos de uso e Política de Privacidade da Padaria 
+   Contatos da Padaria/junto com os links de redes sociais da padaria-->
+   <footer class="rodape_padaria">
+    <section class="localizacao_contato">
+      <h2 class="lugar">Padaria Zé do Pão</h2>
+      <h2 class="localizacao">Rua Lourenço de Almeida, 29 - Vila Azevedo, São Paulo - SP</h2>
+      <h2 class="termos_privacidade">Termos de uso e Política de Privacidade</h2>
+      <h2 class="contato">Telefone: +55 (11) 1234-567</h2>
+    </section>
+    <!-- Links das redes sociais da Padaria Zé do Pão -->
+    <section class="redes_sociais">
+      <button class="link_rede"> <img src="../Image/Assets/instagram logo_icon.png" alt="app Insta" width="55" height="55"></button>
+      <button class="link_rede"> <img src="../Image/Assets/facebook logo_icon.png" alt="app Face" width="49" height="49"></button>
+      <button class="link_rede"><img src="../Image/Assets/whatsapp logo_icon.png" alt="app Sapp" width="48" height="48"></button>
+    </section>
+  </footer>
+  <script defer type="text/javascript" src="../JavaScript/main.js"></script>
+</body>
+</html>
